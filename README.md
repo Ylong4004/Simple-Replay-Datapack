@@ -31,11 +31,11 @@ Simple Replay 是一个纯数据包玩家回放系统。它会把玩家的位置
 
 开始前请清空快捷栏第 7 至 9 格。数据包会放入以下控制物品：
 
-| 槽位 | 物品 | 作用 |
-| --- | --- | --- |
-| `hotbar.6` | 开始/暂停/继续录制 | 控制帧写入 |
-| `hotbar.7` | 结束录制 | 停止并打开保存对话框 |
-| `hotbar.8` | 挥手标记 | 手持右键或攻击时记录挥手 |
+| 槽位         | 物品               | 作用                     |
+| ------------ | ------------------ | ------------------------ |
+| `hotbar.6` | 开始/暂停/继续录制 | 控制帧写入               |
+| `hotbar.7` | 结束录制           | 停止并打开保存对话框     |
+| `hotbar.8` | 挥手标记           | 手持右键或攻击时记录挥手 |
 
 录制时，方块交互、放置方块、攻击实体或玩家也会记录为挥手。数据包不会记录或重演方块的放置、破坏和容器变化。
 
@@ -153,17 +153,17 @@ Simple Replay 是一个纯数据包玩家回放系统。它会把玩家的位置
 /function replay:settings/show
 ```
 
-| 设置 | 默认值 | 说明 |
-| --- | --- | --- |
-| `cleanup_same_recording` | `1b` | 播放前清除上一次由同名录像生成的演员 |
-| `cleanup_all_spawned_before_play` | `0b` | 播放前清除全部生成演员 |
-| `remove_spawned_on_finish` | `0b` | 演员结束后移除生成实体 |
-| `playback_speed` | `1` | 每 tick 应用的帧数，范围 1 至 4 |
-| `show_playback_actionbar` | `0b` | 显示播放进度 |
-| `max_record_ticks` | `72000` | 最大录制 tick；`0` 为不限，最高 `144000` |
-| `remove_play_controls_on_finish` | `1b` | 全部回放结束后清理控制物品 |
-| `control_target_glow` | `0b` | 控制物品选中演员时使其发光 |
-| `control_ray_radius` | `"0.9"` | 准心射线采样半径 |
+| 设置                                | 默认值    | 说明                                         |
+| ----------------------------------- | --------- | -------------------------------------------- |
+| `cleanup_same_recording`          | `1b`    | 播放前清除上一次由同名录像生成的演员         |
+| `cleanup_all_spawned_before_play` | `0b`    | 播放前清除全部生成演员                       |
+| `remove_spawned_on_finish`        | `0b`    | 演员结束后移除生成实体                       |
+| `playback_speed`                  | `1`     | 每 tick 应用的帧数，范围 1 至 4              |
+| `show_playback_actionbar`         | `0b`    | 显示播放进度                                 |
+| `max_record_ticks`                | `72000` | 最大录制 tick；`0` 为不限，最高 `144000` |
+| `remove_play_controls_on_finish`  | `1b`    | 全部回放结束后清理控制物品                   |
+| `control_target_glow`             | `0b`    | 控制物品选中演员时使其发光                   |
+| `control_ray_radius`              | `"0.9"` | 准心射线采样半径                             |
 
 设置和录像库都是世界级全局数据，并非每名玩家各自独立。
 
